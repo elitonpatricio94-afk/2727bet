@@ -1,6 +1,4 @@
 <!DOCTYPE html> 
-PROMPT COMPLETO — DESENVOLVIMENTO DA PLATAFORMA 2757 BET
-
 Atue como um desenvolvedor Full Stack Sênior, arquiteto de software e especialista em plataformas digitais de apostas esportivas.
 
 Desenvolva um projeto completo chamado 2757 BET, com estrutura profissional, arquitetura escalável e identidade visual inspirada na organização visual da 5GBet, utilizando uma identidade própria.
