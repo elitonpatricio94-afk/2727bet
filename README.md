@@ -1,3 +1,4 @@
+<!DOCTYPE html> 
 PROMPT COMPLETO — DESENVOLVIMENTO DA PLATAFORMA 2757 BET
 
 Atue como um desenvolvedor Full Stack Sênior, arquiteto de software e especialista em plataformas digitais de apostas esportivas.
@@ -224,5 +225,4 @@ Entregue:
 7. Instruções para enviar ao GitHub.
 8. Instruções para publicar na Vercel.
 9. Explicação de como conectar os provedores autorizados futuramente.
-
-OBJETIVO FINAL: construir a base profissional da 2757 BET, com identidade visual preta, vermelha e dourada, referência visual na 5GBet, estrutura completa de usuários, carteira, administração e preparação financeira, deixando a operação real condicionada às autorizações e integrações aprovadas.
+<html>
